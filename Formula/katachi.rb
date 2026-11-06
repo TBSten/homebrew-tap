@@ -15,7 +15,7 @@ class Katachi < Formula
 
   def install
     libexec.install Dir["*"]
-    # KATACHI_HOME tells the script where katachi-install.sh and the rest of the kit were unpacked.
+    # KATACHI_HOME tells bin/katachi where katachi.main.kts was unpacked.
     (bin/"katachi").write_env_script libexec/"bin/katachi", KATACHI_HOME: libexec
   end
 

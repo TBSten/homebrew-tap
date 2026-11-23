@@ -15,6 +15,9 @@ class Katachi < Formula
 
   def install
     libexec.install Dir["*"]
+    # The 0.4.0 tarball was packed without the execute bit on bin/katachi (KATACHI-455), and the wrapper
+    # below execs it, so set it here. Harmless for tarballs that have it.
+    chmod 0755, libexec/"bin/katachi"
     # KATACHI_HOME tells bin/katachi where katachi.main.kts was unpacked.
     (bin/"katachi").write_env_script libexec/"bin/katachi", KATACHI_HOME: libexec
   end

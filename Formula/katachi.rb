@@ -7,8 +7,8 @@
 class Katachi < Formula
   desc "Architecture definitions for Kotlin projects: the install kit and CLI of katachi"
   homepage "https://tbsten.github.io/katachi"
-  url "https://github.com/TBSten/katachi/releases/download/v0.4.0/katachi-cli-0.4.0.tar.gz"
-  sha256 "6eed309687c06620812c3badbf8cf93039c23283bde439a6d7ec9974c3ddb11f"
+  url "https://github.com/TBSten/katachi/releases/download/v0.5.0/katachi-cli-0.5.0.tar.gz"
+  sha256 "8e19f572b274dc3e433895c7c0b4eeb9d682e3e6dd817d58cb31133ca8aaea13"
   license "MIT"
 
   depends_on "kotlin"

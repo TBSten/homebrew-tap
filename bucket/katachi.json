@@ -1,0 +1,16 @@
+{
+    "version": "0.5.0",
+    "description": "Architecture definitions for Kotlin projects: the install kit and CLI of katachi",
+    "homepage": "https://tbsten.github.io/katachi",
+    "license": "MIT",
+    "notes": "katachi runs on kotlin. Install it if you do not have it: winget install JetBrains.Kotlin.Compiler",
+    "url": "https://github.com/TBSten/katachi/releases/download/v0.5.0/katachi-cli-0.5.0.zip",
+    "hash": "0ed4591eb7f501d165d144cbae7e0653810758dba936b72e78b64396ec28c3be",
+    "bin": "bin\\katachi.cmd",
+    "checkver": {
+        "github": "https://github.com/TBSten/katachi"
+    },
+    "autoupdate": {
+        "url": "https://github.com/TBSten/katachi/releases/download/v$version/katachi-cli-$version.zip"
+    }
+}
